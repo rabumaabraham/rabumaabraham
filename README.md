@@ -1,9 +1,3 @@
-### Hello world!
-
-I'm a Software Engineer focused on full-stack development, open source, AI, automation, and cloud technologies.
-
----
-
 ### Open Source Contributions
 
 **[The Apache Software Foundation](https://github.com/apache)**
@@ -21,9 +15,3 @@ I'm a Software Engineer focused on full-stack development, open source, AI, auto
 
 **[PostHog](https://github.com/PostHog)**
 - [PostHog](https://github.com/PostHog/posthog) → [Merged PRs ↗](https://github.com/PostHog/posthog/pulls?q=is%3Apr+state%3Amerged+author%3Arabumaabraham)
-
----
-
-### Find me around the web
-
-[GitLab](https://gitlab.com/rabumaabraham) · [LeetCode](https://leetcode.com/u/rabuma) · [Hashnode](https://hashnode.com/@rabuma) · [Email](mailto:iamrabuma@gmail.com)
