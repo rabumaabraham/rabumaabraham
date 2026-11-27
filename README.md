@@ -6,12 +6,12 @@
 **[Debian](https://salsa.debian.org/debian)**
 - [DebConf / MiniDebConf](https://salsa.debian.org/debconf-team/public/websites/wafer-debconf) → [Merged MRs ↗](https://salsa.debian.org/debconf-team/public/websites/wafer-debconf/-/merge_requests/?sort=created_date&state=merged&author_username=rabuma&first_page_size=20)
 
-**[Cape Town Python User's Group](https://github.com/CTPUG)**
-- [Wafer](https://github.com/CTPUG/wafer) → [Merged PRs ↗](https://github.com/CTPUG/wafer/pulls?q=is%3Apr+state%3Amerged+author%3Arabumaabraham)
-
 **[Wikimedia Foundation](https://github.com/wikimedia)**
-- [Wikisource Reader](https://github.com/cis-india/Wikisource-Reader) → [Merged PRs ↗](https://github.com/cis-india/Wikisource-Reader/pulls?q=is%3Apr+state%3Amerged+author%3Arabumaabraham)
 - [WSIndex](https://gitlab.wikimedia.org/toolforge-repos/wsindex) → [Merged MRs ↗](https://gitlab.wikimedia.org/toolforge-repos/wsindex/-/merge_requests/?state=merged&author_username=rabuma)
+- [Wikisource Reader](https://github.com/cis-india/Wikisource-Reader) → [Merged PRs ↗](https://github.com/cis-india/Wikisource-Reader/pulls?q=is%3Apr+state%3Amerged+author%3Arabumaabraham)
 
 **[PostHog](https://github.com/PostHog)**
 - [PostHog](https://github.com/PostHog/posthog) → [Merged PRs ↗](https://github.com/PostHog/posthog/pulls?q=is%3Apr+state%3Amerged+author%3Arabumaabraham)
+
+**[Cape Town Python User's Group](https://github.com/CTPUG)**
+- [Wafer](https://github.com/CTPUG/wafer) → [Merged PRs ↗](https://github.com/CTPUG/wafer/pulls?q=is%3Apr+state%3Amerged+author%3Arabumaabraham)
